@@ -1,40 +1,40 @@
 {
-  "geradoEm": "2026-12-01T15:36:37.685Z",
+  "geradoEm": "2026-12-02T13:31:02.506Z",
   "totais": {
-    "totalGeral": 5879,
+    "totalGeral": 5897,
     "porCategoria": {
-      "masculino": 4303,
-      "feminino": 703,
-      "jogadores": 873
+      "masculino": 4314,
+      "feminino": 706,
+      "jogadores": 877
     }
   },
   "porEstado": {
-    "PE": 4225,
-    "CE": 4327,
-    "BA": 3007,
-    "AL": 3338,
-    "RN": 662,
+    "PE": 4237,
+    "CE": 4339,
+    "BA": 3019,
+    "AL": 3349,
+    "RN": 664,
     "PB": 106,
-    "MA": 3035,
-    "PI": 502,
-    "SE": 2711
+    "MA": 3045,
+    "PI": 503,
+    "SE": 2719
   },
   "topClubes": [
     {
       "nome": "Sport",
-      "total": 2752
+      "total": 2759
     },
     {
       "nome": "Vitória",
-      "total": 2000
+      "total": 2006
     },
     {
       "nome": "Bahia",
-      "total": 922
+      "total": 928
     },
     {
       "nome": "Fortaleza",
-      "total": 596
+      "total": 598
     },
     {
       "nome": "Ceará",
@@ -44,27 +44,27 @@
   "fontesRanking": [
     {
       "nome": "Gazeta Esportiva",
-      "total": 4236
+      "total": 4249
     },
     {
       "nome": "Bahia Esportes",
-      "total": 206
+      "total": 207
     },
     {
       "nome": "Pernambuco Press",
-      "total": 203
+      "total": 204
     },
     {
       "nome": "Diário do Ceará",
-      "total": 203
+      "total": 204
     },
     {
       "nome": "Salvador News",
-      "total": 179
+      "total": 180
     },
     {
       "nome": "Ceará Esportes",
-      "total": 179
+      "total": 180
     },
     {
       "nome": "Vozão Diário",

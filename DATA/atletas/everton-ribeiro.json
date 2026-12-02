@@ -14,6 +14,22 @@
   "fotoUrl": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=300&auto=format&fit=crop",
   "noticias": [
     {
+      "data": "2026-12-02T13:31:02.413Z",
+      "titulo": "Everton Ribeiro completa 120 jogos pelo Bahia com golaço na Fonte Nova",
+      "desc": "O veterano meia do Bahia comandou a vitória tricolor com passes decisivos e um belíssimo gol de fora da área, aplaudido de pé.",
+      "fonte": "Bahia Esportes",
+      "url": "https://www.gazetaesportiva.com?id=curado-jogadores-0-2026-12-02",
+      "imagem": "https://images.unsplash.com/photo-1543351611-58f69d7c1781?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "data": "2026-12-02T12:13:00.000Z",
+      "titulo": "Bastidores da despedida e último treino de Everton Ribeiro no Bahia",
+      "desc": "Confira como foi o último dia no atleta no CT; meia fará último jogo com a camisa tricolor na rodada final do Brasileirão.\nO post Bastidores da despedida e último treino de Everton...",
+      "fonte": "Gazeta Esportiva",
+      "url": "https://www.gazetaesportiva.com/todas-as-noticias/bastidores-da-despedida-e-ultimo-treino-de-everton-ribeiro-no-bahia/",
+      "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/UglMZW9F-1920Bastidores.webp"
+    },
+    {
       "data": "2026-12-01T15:36:37.600Z",
       "titulo": "Everton Ribeiro completa 120 jogos pelo Bahia com golaço na Fonte Nova",
       "desc": "O veterano meia do Bahia comandou a vitória tricolor com passes decisivos e um belíssimo gol de fora da área, aplaudido de pé.",
