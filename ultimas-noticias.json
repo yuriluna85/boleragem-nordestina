@@ -1,7 +1,23 @@
 {
-  "ultimaAtualizacao": "2026-12-07T03:42:45.572Z",
+  "ultimaAtualizacao": "2026-12-07T14:39:05.437Z",
   "dados": {
     "masculino": [
+      {
+        "titulo": "Destaque do Vasco, Alan Lescano entra no radar do Benfica",
+        "desc": "Destaque do Vasco, Alan Lescano entra na mira do Benfica\nO post Destaque do Vasco, Alan Lescano entra no radar do Benfica apareceu primeiro em Gazeta Esportiva.",
+        "url": "https://www.gazetaesportiva.com/times/vasco/benfica-consulta-vasco-por-alan-lescano/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/lescanovasco.webp",
+        "data": "2026-12-07T12:34:26.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
+      {
+        "titulo": "Basílio avalia temporada do Corinthians e opina sobre Janikian",
+        "desc": "Basílio avalia temporada do Corinthians e opina sobre Janikian\nO post Basílio avalia temporada do Corinthians e opina sobre Janikian apareceu primeiro em Gazeta Esportiva.",
+        "url": "https://www.gazetaesportiva.com/times/corinthians/basilio-avalia-temporada-corinthians-e-comenta-sergio-janikian/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/IMG_2221.webp",
+        "data": "2026-12-07T10:00:14.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
       {
         "titulo": "Confira todos os premiados da 23ª edição do troféu Mesa Redonda",
         "desc": "Confira todos os premiados da 23ª edição do troféu Mesa Redonda\nO post Confira todos os premiados da 23ª edição do troféu Mesa Redonda apareceu primeiro em Gazeta Esportiva.",
@@ -89,30 +105,6 @@
         "imagem": "https://static.gazetaesportiva.com/uploads/2026/11/AFP__20261101__D6488E9__v1__HighRes__FblItaSerieAJuventusNapoli.webp",
         "data": "2026-12-06T18:48:20.000Z",
         "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Melhores momentos: Monaco 2 x 1 Angers pelo Campeonato Francês",
-        "desc": "Melhores momentos: Monaco 2 x 1 Angers pelo Campeonato Francês\nO post Melhores momentos: Monaco 2 x 1 Angers pelo Campeonato Francês apareceu primeiro em Gazeta Esportiva.",
-        "url": "https://www.gazetaesportiva.com/campeonatos/ligue-1/melhores-momentos-monaco-2-x-1-angers-pelo-campeonato-frances/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261205__D9LU9ZR__v1__MidRes__FblFraLigue1MonacoAngers.webp",
-        "data": "2026-12-06T17:05:45.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Luis Enrique e Marquinhos celebram o Natal no Campus",
-        "desc": "Luis Enrique e Marquinhos celebram o Natal no Campus\nO post Luis Enrique e Marquinhos celebram o Natal no Campus apareceu primeiro em Gazeta Esportiva.",
-        "url": "https://www.gazetaesportiva.com/times/paris-saint-germain/luis-enrique-e-marquinhos-celebram-o-natal-no-campus/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/Luis-Enrique.webp",
-        "data": "2026-12-06T17:02:13.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Xabi Alonso promete evolução do Chelsea após vitória sobre o Liverpool",
-        "desc": "Xabi Alonso promete evolução do Chelsea após vitória sobre o Liverpool\nO post Xabi Alonso promete evolução do Chelsea após vitória sobre o Liverpool apareceu primeiro em Gazeta Esp...",
-        "url": "https://www.gazetaesportiva.com/times/chelsea/xabi-alonso-promete-evolucao-do-chelsea-apos-vitoria-sobre-o-liverpool/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/shzgbkqf-1920Xabi-Alonso.webp",
-        "data": "2026-12-06T15:58:38.000Z",
-        "fonte": "Gazeta Esportiva"
       }
     ],
     "feminino": [
@@ -122,7 +114,7 @@
         "fonte": "Ceará Esportes",
         "imagem": "https://images.unsplash.com/photo-1543351611-58f69d7c1781?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-feminino-0-2026-12-07",
-        "data": "2026-12-07T03:42:45.524Z",
+        "data": "2026-12-07T14:39:05.432Z",
         "id": "curado-feminino-0"
       },
       {
@@ -131,7 +123,7 @@
         "fonte": "Pernambuco Press",
         "imagem": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-feminino-1-2026-12-07",
-        "data": "2026-12-07T00:42:45.524Z",
+        "data": "2026-12-07T11:39:05.432Z",
         "id": "curado-feminino-1"
       },
       {
@@ -139,8 +131,8 @@
         "desc": "O Tricolor de Aço se reforça visando a disputa do mata-mata do Brasileiro Feminino A2. Apresentação das novas atletas ocorre nesta segunda.",
         "fonte": "Salvador News",
         "imagem": "https://images.unsplash.com/photo-1551958219-acbc608c6d77?q=80&w=600&auto=format&fit=crop",
-        "url": "https://www.gazetaesportiva.com?id=curado-feminino-2-2026-12-06",
-        "data": "2026-12-06T21:42:45.524Z",
+        "url": "https://www.gazetaesportiva.com?id=curado-feminino-2-2026-12-07",
+        "data": "2026-12-07T08:39:05.432Z",
         "id": "curado-feminino-2"
       },
       {
@@ -159,7 +151,7 @@
         "fonte": "Bahia Esportes",
         "imagem": "https://images.unsplash.com/photo-1543351611-58f69d7c1781?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-jogadores-0-2026-12-07",
-        "data": "2026-12-07T03:42:45.524Z",
+        "data": "2026-12-07T14:39:05.432Z",
         "id": "curado-jogadores-0"
       },
       {
@@ -168,7 +160,7 @@
         "fonte": "Diário do Ceará",
         "imagem": "https://images.unsplash.com/photo-1518063319789-7217e6706b04?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-jogadores-1-2026-12-07",
-        "data": "2026-12-07T00:42:45.524Z",
+        "data": "2026-12-07T11:39:05.432Z",
         "id": "curado-jogadores-1"
       },
       {
@@ -176,8 +168,8 @@
         "desc": "O jovem meio-campista de apenas 18 anos despertou interesse de clubes da Bundesliga após excelente atuação na Copa São Paulo.",
         "fonte": "Vozão Diário",
         "imagem": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=600&auto=format&fit=crop",
-        "url": "https://www.gazetaesportiva.com?id=curado-jogadores-2-2026-12-06",
-        "data": "2026-12-06T21:42:45.524Z",
+        "url": "https://www.gazetaesportiva.com?id=curado-jogadores-2-2026-12-07",
+        "data": "2026-12-07T08:39:05.432Z",
         "id": "curado-jogadores-2"
       }
     ]
