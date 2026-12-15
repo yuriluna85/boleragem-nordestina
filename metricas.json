@@ -1,44 +1,44 @@
 {
-  "geradoEm": "2026-12-14T13:41:17.917Z",
+  "geradoEm": "2026-12-15T11:08:07.703Z",
   "totais": {
-    "totalGeral": 6208,
+    "totalGeral": 6218,
     "porCategoria": {
-      "masculino": 4541,
-      "feminino": 748,
-      "jogadores": 919
+      "masculino": 4545,
+      "feminino": 751,
+      "jogadores": 922
     }
   },
   "porEstado": {
-    "PE": 4432,
-    "CE": 4602,
-    "BA": 3137,
-    "AL": 3508,
-    "RN": 694,
-    "PB": 112,
-    "MA": 3182,
-    "PI": 531,
-    "SE": 2836
+    "PE": 4441,
+    "CE": 4608,
+    "BA": 3143,
+    "AL": 3514,
+    "RN": 696,
+    "PB": 113,
+    "MA": 3189,
+    "PI": 533,
+    "SE": 2842
   },
   "topClubes": [
     {
       "nome": "Sport",
-      "total": 2962
+      "total": 2964
     },
     {
       "nome": "Vitória",
-      "total": 2070
+      "total": 2073
     },
     {
       "nome": "Bahia",
-      "total": 973
+      "total": 977
     },
     {
       "nome": "Fortaleza",
-      "total": 629
+      "total": 632
     },
     {
       "nome": "Ceará",
-      "total": 383
+      "total": 385
     }
   ],
   "fontesRanking": [
@@ -48,43 +48,43 @@
     },
     {
       "nome": "Bahia Esportes",
-      "total": 219
+      "total": 220
     },
     {
       "nome": "Pernambuco Press",
-      "total": 216
+      "total": 217
     },
     {
       "nome": "Diário do Ceará",
-      "total": 216
+      "total": 217
     },
     {
       "nome": "Salvador News",
-      "total": 192
+      "total": 193
     },
     {
       "nome": "Ceará Esportes",
-      "total": 192
+      "total": 193
     },
     {
       "nome": "Vozão Diário",
-      "total": 184
+      "total": 185
     },
     {
       "nome": "Portal Paraíba",
-      "total": 101
+      "total": 102
     },
     {
       "nome": "Nordestão FC",
-      "total": 90
+      "total": 91
     },
     {
       "nome": "Diário de Esportes",
-      "total": 85
+      "total": 86
     },
     {
       "nome": "Bahia Notícias",
-      "total": 82
+      "total": 83
     },
     {
       "nome": "Ceará Notícias",
