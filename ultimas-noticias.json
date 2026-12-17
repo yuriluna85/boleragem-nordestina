@@ -1,7 +1,31 @@
 {
-  "ultimaAtualizacao": "2026-12-16T23:09:37.947Z",
+  "ultimaAtualizacao": "2026-12-17T03:23:59.802Z",
   "dados": {
     "masculino": [
+      {
+        "titulo": "Cruzeiro vence a primeira, e Campinas dá adeus ao Mundial de Clubes",
+        "desc": "Cruzeiro conquista primeira vitória, e Campinas se despede do Mundial de Clubes de Vôlei\nO post Cruzeiro vence a primeira, e Campinas dá adeus ao Mundial de Clubes apareceu primeir...",
+        "url": "https://www.gazetaesportiva.com/mais-esportes/volei/cruzeiro-vence-a-primeira-e-campinas-da-adeus-ao-mundial-de-clubes/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/dff2852a-36ab-43c9-9f51-a9a60e12c2dc.webp",
+        "data": "2026-12-17T02:01:02.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
+      {
+        "titulo": "NBA avalia expansão com novas equipes em Las Vegas e Seattle",
+        "desc": "NBA avalia expansão com novas equipes em Las Vegas e Seattle\nO post NBA avalia expansão com novas equipes em Las Vegas e Seattle apareceu primeiro em Gazeta Esportiva.",
+        "url": "https://www.gazetaesportiva.com/campeonatos/nba/nba-expansao-las-vegas-seattle-2/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261212__2309429876__v1__HighRes__ChampionshipEmiratesNbaCup2026.webp",
+        "data": "2026-12-17T01:56:36.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
+      {
+        "titulo": "Com um gol e três passes, ex-Palmeiras brilha em goleada do Sporting",
+        "desc": "Sporting goleia Atlético CP por 7 a 1 e avança às quartas da Taça de Portugal\nO post Com um gol e três passes, ex-Palmeiras brilha em goleada do Sporting apareceu primeiro em Gazet...",
+        "url": "https://www.gazetaesportiva.com/times/sporting-por/sporting-atletico-cp-taca-de-portugal/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/01/luis-guilherme-sporting.webp",
+        "data": "2026-12-17T01:29:49.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
       {
         "titulo": "Fifa reformulará Prêmio da Paz após críticas por homenagem a Trump",
         "desc": "Fifa reformulará Prêmio da Paz após críticas por homenagem a Trump\nO post Fifa reformulará Prêmio da Paz após críticas por homenagem a Trump apareceu primeiro em Gazeta Esportiva.",
@@ -89,17 +113,25 @@
         "desc": "As Leoas venceram o clássico com autoridade por 4 a 1 e continuam invictas na competição nacional de futebol feminino.",
         "fonte": "Ceará Esportes",
         "imagem": "https://images.unsplash.com/photo-1543351611-58f69d7c1781?q=80&w=600&auto=format&fit=crop",
-        "url": "https://www.gazetaesportiva.com?id=curado-feminino-0-2026-12-16",
-        "data": "2026-12-16T23:09:37.940Z",
+        "url": "https://www.gazetaesportiva.com?id=curado-feminino-0-2026-12-17",
+        "data": "2026-12-17T03:23:59.797Z",
         "id": "curado-feminino-0"
+      },
+      {
+        "titulo": "Osasco supera Brusque e conquista sétima vitória na Superliga feminina",
+        "desc": "Osasco supera Brusque e conquista sétima vitória na Superliga Feminina\nO post Osasco supera Brusque e conquista sétima vitória na Superliga feminina apareceu primeiro em Gazeta Esp...",
+        "url": "https://www.gazetaesportiva.com/campeonatos/superliga-feminina-de-volei/osasco-vence-brusque-sobe-quarto-superliga-feminina/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/952327543_18662440966000878_637459070294460856_n-1-1.webp",
+        "data": "2026-12-17T03:20:24.000Z",
+        "fonte": "Gazeta Esportiva"
       },
       {
         "titulo": "Sport Feminino atrai público recorde na Arena de Pernambuco",
         "desc": "Mais de 15 mil torcedores empurraram as Leoas na vitória histórica contra o Bahia. Um novo marco para o esporte feminino no Nordeste.",
         "fonte": "Pernambuco Press",
         "imagem": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?q=80&w=600&auto=format&fit=crop",
-        "url": "https://www.gazetaesportiva.com?id=curado-feminino-1-2026-12-16",
-        "data": "2026-12-16T20:09:37.940Z",
+        "url": "https://www.gazetaesportiva.com?id=curado-feminino-1-2026-12-17",
+        "data": "2026-12-17T00:23:59.797Z",
         "id": "curado-feminino-1"
       },
       {
@@ -108,7 +140,7 @@
         "fonte": "Salvador News",
         "imagem": "https://images.unsplash.com/photo-1551958219-acbc608c6d77?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-feminino-2-2026-12-16",
-        "data": "2026-12-16T17:09:37.940Z",
+        "data": "2026-12-16T21:23:59.797Z",
         "id": "curado-feminino-2"
       }
     ],
@@ -118,9 +150,17 @@
         "desc": "O veterano meia do Bahia comandou a vitória tricolor com passes decisivos e um belíssimo gol de fora da área, aplaudido de pé.",
         "fonte": "Bahia Esportes",
         "imagem": "https://images.unsplash.com/photo-1543351611-58f69d7c1781?q=80&w=600&auto=format&fit=crop",
-        "url": "https://www.gazetaesportiva.com?id=curado-jogadores-0-2026-12-16",
-        "data": "2026-12-16T23:09:37.941Z",
+        "url": "https://www.gazetaesportiva.com?id=curado-jogadores-0-2026-12-17",
+        "data": "2026-12-17T03:23:59.797Z",
         "id": "curado-jogadores-0"
+      },
+      {
+        "titulo": "Ex-atacante da Inter de Milão assume seleção da Macedônia do Norte",
+        "desc": "Ex-atacante da Inter de Milão assume seleção da Macedônia do Norte\nO post Ex-atacante da Inter de Milão assume seleção da Macedônia do Norte apareceu primeiro em Gazeta Esportiva.",
+        "url": "https://www.gazetaesportiva.com/campeonatos/eurocopa/goran-pandev-tecnico-macedonia-do-norte/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/SaveClip.App_653872718_18132097846527070_2833967773276347631_n.webp",
+        "data": "2026-12-17T02:03:20.000Z",
+        "fonte": "Gazeta Esportiva"
       },
       {
         "titulo": "Festa em Doha! PSG comemora conquista do bi da Copa Intercontinental",
@@ -129,15 +169,6 @@
         "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/9brks6cj-1920Festa.webp",
         "data": "2026-12-16T20:55:56.000Z",
         "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Renato Kayzer entra na mira de clubes europeus após grande fase no Castelão",
-        "desc": "Artilheiro do Fortaleza marcou 15 gols nos últimos 20 jogos. Agentes confirmam contatos de times da Itália e de Portugal.",
-        "fonte": "Diário do Ceará",
-        "imagem": "https://images.unsplash.com/photo-1518063319789-7217e6706b04?q=80&w=600&auto=format&fit=crop",
-        "url": "https://www.gazetaesportiva.com?id=curado-jogadores-1-2026-12-16",
-        "data": "2026-12-16T20:09:37.941Z",
-        "id": "curado-jogadores-1"
       },
       {
         "titulo": "Novorizontino anuncia a contratação do atacante Perotti, ex-Sport",
