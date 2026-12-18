@@ -1,44 +1,44 @@
 {
-  "geradoEm": "2026-12-17T20:55:39.239Z",
+  "geradoEm": "2026-12-18T00:11:41.202Z",
   "totais": {
-    "totalGeral": 6282,
+    "totalGeral": 6290,
     "porCategoria": {
-      "masculino": 4593,
-      "feminino": 759,
-      "jogadores": 930
+      "masculino": 4597,
+      "feminino": 760,
+      "jogadores": 933
     }
   },
   "porEstado": {
-    "PE": 4470,
-    "CE": 4665,
-    "BA": 3169,
-    "AL": 3546,
-    "RN": 701,
-    "PB": 113,
-    "MA": 3214,
-    "PI": 537,
-    "SE": 2871
+    "PE": 4477,
+    "CE": 4670,
+    "BA": 3173,
+    "AL": 3552,
+    "RN": 702,
+    "PB": 114,
+    "MA": 3219,
+    "PI": 539,
+    "SE": 2876
   },
   "topClubes": [
     {
       "nome": "Sport",
-      "total": 3010
+      "total": 3011
     },
     {
       "nome": "Vitória",
-      "total": 2088
+      "total": 2090
     },
     {
       "nome": "Bahia",
-      "total": 983
+      "total": 985
     },
     {
       "nome": "Fortaleza",
-      "total": 635
+      "total": 638
     },
     {
       "nome": "Ceará",
-      "total": 386
+      "total": 388
     }
   ],
   "fontesRanking": [
@@ -48,7 +48,7 @@
     },
     {
       "nome": "Bahia Esportes",
-      "total": 222
+      "total": 223
     },
     {
       "nome": "Pernambuco Press",
@@ -56,35 +56,35 @@
     },
     {
       "nome": "Diário do Ceará",
-      "total": 218
+      "total": 219
+    },
+    {
+      "nome": "Ceará Esportes",
+      "total": 196
     },
     {
       "nome": "Salvador News",
       "total": 195
     },
     {
-      "nome": "Ceará Esportes",
-      "total": 195
-    },
-    {
       "nome": "Vozão Diário",
-      "total": 186
+      "total": 187
     },
     {
       "nome": "Portal Paraíba",
-      "total": 102
+      "total": 103
     },
     {
       "nome": "Nordestão FC",
-      "total": 91
+      "total": 92
     },
     {
       "nome": "Diário de Esportes",
-      "total": 86
+      "total": 87
     },
     {
       "nome": "Bahia Notícias",
-      "total": 83
+      "total": 84
     },
     {
       "nome": "Ceará Notícias",
