@@ -12,5 +12,14 @@
   "conquistas": "Campeonato Brasileiro - Série B (2021), Campeonato Baiano (2024)",
   "biografia": "Zagueiro de vigor físico imponente, precisão nos desarmes e excelente jogo aéreo. Kanu destaca-se como o xerife e um dos pilares defensivos da equipe no cenário regional e nacional.",
   "fotoUrl": "https://images.unsplash.com/photo-1486282414372-3580f3c4eedb?q=80&w=300&auto=format&fit=crop",
-  "noticias": []
+  "noticias": [
+    {
+      "data": "2026-12-24T12:31:25.000Z",
+      "titulo": "São Paulo encaminha contratação do zagueiro Kanu, do Bahia",
+      "desc": "O São Paulo encaminhou a contratação de Kanu, zagueiro do Bahia, para 2027. O defensor de 29 anos deve assinar por duas temporadas e será o segundo reforço encaminhado pelo Tricolo...",
+      "fonte": "Gazeta Esportiva",
+      "url": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-encaminha-contratacao-kanu-bahia/",
+      "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/55688501016_468736b212_o.webp"
+    }
+  ]
 }
