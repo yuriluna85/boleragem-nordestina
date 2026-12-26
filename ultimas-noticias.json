@@ -1,7 +1,31 @@
 {
-  "ultimaAtualizacao": "2026-12-26T13:59:30.187Z",
+  "ultimaAtualizacao": "2026-12-26T18:44:15.955Z",
   "dados": {
     "masculino": [
+      {
+        "titulo": "Flaco López, do Palmeiras, inaugura mural em estádio que leva seu nome na Argentina",
+        "desc": "De férias do Palmeiras, após conquistar três títulos, Flaco López tem curtido uns dias de descanso em sua cidade natal na Argentina: em Corrientes, no município de San Lorenzo. O a...",
+        "url": "https://www.gazetaesportiva.com/times/palmeiras/flaco-lopez-palmeiras-inaugura-mural-homenagem-argentina/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/WhatsApp-Image-2026-12-26-at-14.22.03.webp",
+        "data": "2026-12-26T17:24:01.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
+      {
+        "titulo": "Tottenham derrota Bournemouth e volta a vencer no Inglês depois de quatro jogos",
+        "desc": "O Tottenham venceu o Bournemouth por 1 a 0 neste sábado (26), pela 17ª rodada do Campeonato Inglês, e encerrou uma sequência de quatro jogos sem vitória. James Maddison marcou o ún...",
+        "url": "https://www.gazetaesportiva.com/campeonatos/premier-league/tottenham-derrota-bournemouth-e-volta-a-vencer-no-ingles-depois-de-quatro-jogos/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261226__E3F92D6__v1__HighRes__FblEngPrTottenhamBournemouth.webp",
+        "data": "2026-12-26T17:02:24.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
+      {
+        "titulo": "Barça embalado ameaça Real Madrid com mais um ano sem títulos",
+        "desc": "O Barcelona chegou à pausa de Natal na liderança isolada do Campeonato Espanhol, com oito pontos de vantagem sobre o Real Madrid. A equipe catalã acumula 12 vitórias consecutivas e...",
+        "url": "https://www.gazetaesportiva.com/campeonatos/laliga/barca-embalado-ameaca-real-madrid-com-mais-um-ano-sem-titulos/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261025__D4E88FC__v1__HighRes__FblEspLigaBarcelonaRealMadrid-360x240-1.webp",
+        "data": "2026-12-26T16:02:38.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
       {
         "titulo": "Parceiro de cinco clubes, programa de torcedores supera expectativa e mira 5 milhões de adesões em 2027",
         "desc": "O Torcedor Premiado deve encerrar 2026 com quase 1 milhão de assinantes, número dez vezes superior à expectativa inicial. Em entrevista à Gazeta Esportiva, o CEO da CRMBonus, Alexa...",
@@ -81,30 +105,6 @@
         "imagem": "https://static.gazetaesportiva.com/uploads/2025/09/Hincapie.webp",
         "data": "2026-12-24T13:30:44.000Z",
         "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Conmebol revela quanto o Palmeiras acumulou em premiação com o tetra da Libertadores",
-        "desc": "O Palmeiras acumulou US$ 34,27 milhões (R$ 193,6 milhões) em premiações pela campanha que terminou com o título da Libertadores, conquistado após a vitória sobre o Estudiantes. Com...",
-        "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-arrecadacao-premiacao-libertadores-2026/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/28112026_cg_palmeiras_6540_198.webp",
-        "data": "2026-12-24T11:38:50.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Raio mata seis pessoas em partida de futebol na África do Sul",
-        "desc": "Uma tragédia durante uma partida de futebol deixou seis mortos e 11 feridos após a queda de um raio em um campo esportivo no vilarejo de Raphahlelo, na província de Limpopo, na Áfr...",
-        "url": "https://www.gazetaesportiva.com/todas-as-noticias/raio-atinge-campo-de-futebol-na-africa-do-sul-e-deixa-seis-mortos/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/1_afp__20260817__c4uu7mx__v3__highres__topshotsafricapoliticsdiplomacysadcdemostration-39721903-1.webp",
-        "data": "2026-12-24T11:34:30.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Xabi Alonso brinca com repórter na coletiva do Chelsea",
-        "desc": "Xabi Alonso brinca com repórter na coletiva do Chelsea\nO post Xabi Alonso brinca com repórter na coletiva do Chelsea apareceu primeiro em Gazeta Esportiva.",
-        "url": "https://www.gazetaesportiva.com/times/chelsea/xabi-alonso-brinca-com-reporter-na-coletiva-do-chelsea/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/shzgbkqf-1920Xabi-Alonso.webp",
-        "data": "2026-12-24T11:30:32.000Z",
-        "fonte": "Gazeta Esportiva"
       }
     ],
     "feminino": [
@@ -114,7 +114,7 @@
         "fonte": "Ceará Esportes",
         "imagem": "https://images.unsplash.com/photo-1543351611-58f69d7c1781?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-feminino-0-2026-12-26",
-        "data": "2026-12-26T13:59:30.178Z",
+        "data": "2026-12-26T18:44:15.948Z",
         "id": "curado-feminino-0"
       },
       {
@@ -123,7 +123,7 @@
         "fonte": "Pernambuco Press",
         "imagem": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-feminino-1-2026-12-26",
-        "data": "2026-12-26T10:59:30.178Z",
+        "data": "2026-12-26T15:44:15.948Z",
         "id": "curado-feminino-1"
       },
       {
@@ -132,7 +132,7 @@
         "fonte": "Salvador News",
         "imagem": "https://images.unsplash.com/photo-1551958219-acbc608c6d77?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-feminino-2-2026-12-26",
-        "data": "2026-12-26T07:59:30.178Z",
+        "data": "2026-12-26T12:44:15.948Z",
         "id": "curado-feminino-2"
       }
     ],
@@ -191,14 +191,6 @@
         "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-torcida-presentes-de-natal/",
         "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/09122026_cg_palmeiras_0562_239.webp",
         "data": "2026-12-25T09:00:26.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "São Paulo encaminha contratação do zagueiro Kanu, do Bahia",
-        "desc": "O São Paulo encaminhou a contratação de Kanu, zagueiro do Bahia, para 2027. O defensor de 29 anos deve assinar por duas temporadas e será o segundo reforço encaminhado pelo Tricolo...",
-        "url": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-encaminha-contratacao-kanu-bahia/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/55688501016_468736b212_o.webp",
-        "data": "2026-12-24T12:31:25.000Z",
         "fonte": "Gazeta Esportiva"
       }
     ]
