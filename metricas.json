@@ -1,18 +1,18 @@
 {
-  "geradoEm": "2026-12-25T20:45:35.956Z",
+  "geradoEm": "2026-12-26T00:52:20.599Z",
   "totais": {
-    "totalGeral": 6462,
+    "totalGeral": 6463,
     "porCategoria": {
       "masculino": 4709,
-      "feminino": 786,
+      "feminino": 787,
       "jogadores": 967
     }
   },
   "porEstado": {
-    "PE": 4593,
-    "CE": 4799,
+    "PE": 4594,
+    "CE": 4800,
     "BA": 3252,
-    "AL": 3647,
+    "AL": 3648,
     "RN": 739,
     "PB": 117,
     "MA": 3312,
@@ -34,7 +34,7 @@
     },
     {
       "nome": "Fortaleza",
-      "total": 659
+      "total": 660
     },
     {
       "nome": "Ceará",
@@ -59,11 +59,11 @@
       "total": 227
     },
     {
-      "nome": "Salvador News",
-      "total": 203
+      "nome": "Ceará Esportes",
+      "total": 204
     },
     {
-      "nome": "Ceará Esportes",
+      "nome": "Salvador News",
       "total": 203
     },
     {
