@@ -1,23 +1,23 @@
 {
-  "geradoEm": "2026-12-26T22:37:15.642Z",
+  "geradoEm": "2026-12-27T02:13:33.229Z",
   "totais": {
-    "totalGeral": 6470,
+    "totalGeral": 6473,
     "porCategoria": {
-      "masculino": 4713,
-      "feminino": 789,
+      "masculino": 4715,
+      "feminino": 790,
       "jogadores": 968
     }
   },
   "porEstado": {
-    "PE": 4601,
-    "CE": 4805,
-    "BA": 3256,
-    "AL": 3652,
-    "RN": 743,
+    "PE": 4603,
+    "CE": 4807,
+    "BA": 3258,
+    "AL": 3655,
+    "RN": 744,
     "PB": 117,
-    "MA": 3318,
+    "MA": 3319,
     "PI": 561,
-    "SE": 2959
+    "SE": 2961
   },
   "topClubes": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "nome": "Vitória",
-      "total": 2129
+      "total": 2130
     },
     {
       "nome": "Bahia",
@@ -34,7 +34,7 @@
     },
     {
       "nome": "Fortaleza",
-      "total": 661
+      "total": 662
     },
     {
       "nome": "Ceará",
@@ -44,7 +44,7 @@
   "fontesRanking": [
     {
       "nome": "Gazeta Esportiva",
-      "total": 4635
+      "total": 4637
     },
     {
       "nome": "Bahia Esportes",
@@ -59,11 +59,11 @@
       "total": 227
     },
     {
-      "nome": "Salvador News",
-      "total": 204
+      "nome": "Ceará Esportes",
+      "total": 205
     },
     {
-      "nome": "Ceará Esportes",
+      "nome": "Salvador News",
       "total": 204
     },
     {
