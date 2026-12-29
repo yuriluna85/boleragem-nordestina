@@ -1,70 +1,42 @@
 {
-  "ultimaAtualizacao": "2026-12-29T02:08:31.072Z",
+  "ultimaAtualizacao": "2026-12-29T09:51:12.982Z",
   "dados": {
     "masculino": [
       {
-        "titulo": "Benfica x Sporting: veja prováveis escalações e onde assistir ao duelo pelo Português",
-        "desc": "Benfica e Sporting se enfrentam nesta terça-feira (29), às 17h45 (de Brasília), no Estádio da Luz, em Lisboa, pela 16ª rodada do Campeonato Português. A partida terá transmissão da...",
-        "url": "https://www.gazetaesportiva.com/campeonatos/liga-nos/benfica-x-sporting-veja-provaveis-escalacoes-e-onde-assistir-ao-duelo-pelo-portugues/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261130__D93W3B8__v1__HighRes__FblPorLigaBenficaFamalicao.webp",
-        "data": "2026-12-28T23:00:14.000Z",
-        "fonte": "Gazeta Esportiva"
+        "titulo": "Sport Recife e Bahia empatam clássico na Ilha do Retiro por 2 a 2",
+        "desc": "Em um jogo emocionante e cheio de alternativas, Leão da Ilha e Esquadrão dividiram pontos pela Série A do Brasileirão. Gols saíram no segundo tempo.",
+        "fonte": "Nordestão FC",
+        "imagem": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=600&auto=format&fit=crop",
+        "url": "https://www.gazetaesportiva.com?id=curado-masculino-0-2026-12-29",
+        "data": "2026-12-29T09:51:12.975Z",
+        "id": "curado-masculino-0"
       },
       {
-        "titulo": "Sem acordo com o Botafogo, Artur não irá permanecer no São Paulo para 2027",
-        "desc": "Artur não ficará no São Paulo para 2027\nO post Sem acordo com o Botafogo, Artur não irá permanecer no São Paulo para 2027 apareceu primeiro em Gazeta Esportiva.",
-        "url": "https://www.gazetaesportiva.com/times/sao-paulo/sem-acordo-com-o-botafogo-artur-nao-ira-permanecer-no-sao-paulo-para-2027/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/55633440900_0302f17041_k-2.webp",
-        "data": "2026-12-28T21:54:00.000Z",
-        "fonte": "Gazeta Esportiva"
+        "titulo": "Fortaleza vence o Ceará no Clássico-Rei e assume topo da tabela",
+        "desc": "O Tricolor do Pici superou o maior rival por 1 a 0 na Arena Castelão com gol de Yago Pikachu e garantiu a liderança do campeonato regional.",
+        "fonte": "Diário de Esportes",
+        "imagem": "https://images.unsplash.com/photo-1518063319789-7217e6706b04?q=80&w=600&auto=format&fit=crop",
+        "url": "https://www.gazetaesportiva.com?id=curado-masculino-1-2026-12-29",
+        "data": "2026-12-29T06:51:12.975Z",
+        "id": "curado-masculino-1"
       },
       {
-        "titulo": "Acertado com São Paulo, Adson decidiu jogo na Bombonera; assista ao gol",
-        "desc": "Adson marca o gol da vitória do Vasco sobre o Boca Juniors, em duelo válido pelo jogo de ida da final da Copa Sul-Americana, na Bombonera.\nO post Acertado com São Paulo, Adson deci...",
-        "url": "https://www.gazetaesportiva.com/videos/adson-antecipa-a-zaga-do-boca-e-marca-o-gol-da-vitoria-do-vasco-na-bombonera/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/55588417296_b504d47012_o.webp",
-        "data": "2026-12-28T21:09:11.000Z",
-        "fonte": "Gazeta Esportiva"
+        "titulo": "Vitória anuncia novo patrocinador master para a temporada 2026",
+        "desc": "O Leão da Barra fechou uma das maiores parcerias de sua história recente. O patrocínio deve viabilizar a vinda de novos reforços em julho.",
+        "fonte": "Bahia Notícias",
+        "imagem": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=600&auto=format&fit=crop",
+        "url": "https://www.gazetaesportiva.com?id=curado-masculino-2-2026-12-29",
+        "data": "2026-12-29T03:51:12.975Z",
+        "id": "curado-masculino-2"
       },
       {
-        "titulo": "São Silvestre: especialista dá dicas de preparação para antes, durante e depois da prova",
-        "desc": "Em entrevista à Gazeta Esportiva, a nutricionista e treinadora Thelma D’Amelio orienta os participantes da São Silvestre sobre alimentação, hidratação, estratégia de corrida e recu...",
-        "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-especialista-da-dicas-de-preparacao-para-antes-durante-e-depois-da-prova/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2025/12/AFP__20251231__89CJ8E3__v1__HighRes__AthleticsBraSaintSilvestre.webp",
-        "data": "2026-12-28T20:31:24.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "São Paulo chega a acordo com o Vasco para contratar Adson",
-        "desc": "São Paulo fica por detalhes de contratar Adson, do Vasco\nO post São Paulo chega a acordo com o Vasco para contratar Adson apareceu primeiro em Gazeta Esportiva.",
-        "url": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-encaminha-contratacao-adson-vasco/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/55626527299_8b3d057ce7_h.webp",
-        "data": "2026-12-28T19:01:29.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Santos intensifica treinos para a disputa da Copinha",
-        "desc": "Santos intensifica treinos para a disputa da Copinha\nO post Santos intensifica treinos para a disputa da Copinha apareceu primeiro em Gazeta Esportiva.",
-        "url": "https://www.gazetaesportiva.com/times/santos/santos-intensifica-treinos-para-a-disputa-da-copinha/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/ntens.webp",
-        "data": "2026-12-28T16:40:24.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Benedetti na mira do Botafogo? Relembre o gol do lateral na vitória do Estudiantes sobre Flamengo",
-        "desc": "Benedetti na mira do Botafogo? Relembre o gol do lateral em vitória do Estudiantes sobre Flamengo\nO post Benedetti na mira do Botafogo? Relembre o gol do lateral na vitória do Estu...",
-        "url": "https://www.gazetaesportiva.com/times/botafogo/benedetti-na-mira-do-botafogo-relembre-o-gol-do-lateral-em-vitoria-do-estudiantes-sobre-flamengo/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/Benedetti.webp",
-        "data": "2026-12-28T15:14:36.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Artilheiro do Palmeiras em 2026; relembre o ano de Flaco López",
-        "desc": "Artilheiro do Palmeiras em 2026; relembre o ano de Flaco López\nO post Artilheiro do Palmeiras em 2026; relembre o ano de Flaco López apareceu primeiro em Gazeta Esportiva.",
-        "url": "https://www.gazetaesportiva.com/times/palmeiras/artilheiro-do-palmeiras-em-2026-relembre-o-ano-de-flaco-lopez/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2025/11/flaco-lopez_271125.webp",
-        "data": "2026-12-28T13:15:24.000Z",
-        "fonte": "Gazeta Esportiva"
+        "titulo": "Botafogo-PB e CRB se enfrentam pelas quartas da Copa do Nordeste",
+        "desc": "Partida de ida será disputada no Almeidão. Expectativa é de casa cheia para apoiar o Belo diante do embalado time alagoano.",
+        "fonte": "Portal Paraíba",
+        "imagem": "https://images.unsplash.com/photo-1504156067013-fbe0f2c8b78b?q=80&w=600&auto=format&fit=crop",
+        "url": "https://www.gazetaesportiva.com?id=curado-masculino-3-2026-12-29",
+        "data": "2026-12-29T00:51:12.975Z",
+        "id": "curado-masculino-3"
       }
     ],
     "feminino": [
@@ -74,7 +46,7 @@
         "fonte": "Ceará Esportes",
         "imagem": "https://images.unsplash.com/photo-1543351611-58f69d7c1781?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-feminino-0-2026-12-29",
-        "data": "2026-12-29T02:08:31.065Z",
+        "data": "2026-12-29T09:51:12.975Z",
         "id": "curado-feminino-0"
       },
       {
@@ -82,8 +54,8 @@
         "desc": "Mais de 15 mil torcedores empurraram as Leoas na vitória histórica contra o Bahia. Um novo marco para o esporte feminino no Nordeste.",
         "fonte": "Pernambuco Press",
         "imagem": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?q=80&w=600&auto=format&fit=crop",
-        "url": "https://www.gazetaesportiva.com?id=curado-feminino-1-2026-12-28",
-        "data": "2026-12-28T23:08:31.065Z",
+        "url": "https://www.gazetaesportiva.com?id=curado-feminino-1-2026-12-29",
+        "data": "2026-12-29T06:51:12.975Z",
         "id": "curado-feminino-1"
       },
       {
@@ -91,51 +63,38 @@
         "desc": "O Tricolor de Aço se reforça visando a disputa do mata-mata do Brasileiro Feminino A2. Apresentação das novas atletas ocorre nesta segunda.",
         "fonte": "Salvador News",
         "imagem": "https://images.unsplash.com/photo-1551958219-acbc608c6d77?q=80&w=600&auto=format&fit=crop",
-        "url": "https://www.gazetaesportiva.com?id=curado-feminino-2-2026-12-28",
-        "data": "2026-12-28T20:08:31.065Z",
+        "url": "https://www.gazetaesportiva.com?id=curado-feminino-2-2026-12-29",
+        "data": "2026-12-29T03:51:12.975Z",
         "id": "curado-feminino-2"
       }
     ],
     "jogadores": [
       {
-        "titulo": "JP Sampaio revela detalhes de venda de Belé e prevê joia do Palmeiras na Europa &#8220;em breve&#8221;",
-        "desc": "O Palmeiras negociou o meia-atacante Erick Belé com o Red Bull Bragantino em negociação envolvendo Lucas Barbosa, que passará a defender o Verdão na próxima temporada. Os clubes de...",
-        "url": "https://www.gazetaesportiva.com/times/palmeiras/negociacao-erick-bele-palmeiras-bragantino/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/02122026_cg_palmeiras_2_44.avif",
-        "data": "2026-12-28T21:43:38.000Z",
-        "fonte": "Gazeta Esportiva"
+        "titulo": "Everton Ribeiro completa 120 jogos pelo Bahia com golaço na Fonte Nova",
+        "desc": "O veterano meia do Bahia comandou a vitória tricolor com passes decisivos e um belíssimo gol de fora da área, aplaudido de pé.",
+        "fonte": "Bahia Esportes",
+        "imagem": "https://images.unsplash.com/photo-1543351611-58f69d7c1781?q=80&w=600&auto=format&fit=crop",
+        "url": "https://www.gazetaesportiva.com?id=curado-jogadores-0-2026-12-29",
+        "data": "2026-12-29T09:51:12.975Z",
+        "id": "curado-jogadores-0"
       },
       {
-        "titulo": "Coordenador da base do Palmeiras comenta situação de Endrick no Real Madrid e dá conselho a ex-Palmeiras",
-        "desc": "João Paulo Sampaio, coordenador das categorias de base do Palmeiras, comentou a situação de Endrick no Real Madrid e demonstrou compreensão pelo desejo do atacante de receber mais ...",
-        "url": "https://www.gazetaesportiva.com/endrick/jp-sampaio-palmeiras-da-conselho-para-endrick-real-madrid/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/53760459061_e5e2949e88_c.webp",
-        "data": "2026-12-28T21:25:07.000Z",
-        "fonte": "Gazeta Esportiva"
+        "titulo": "Renato Kayzer entra na mira de clubes europeus após grande fase no Castelão",
+        "desc": "Artilheiro do Fortaleza marcou 15 gols nos últimos 20 jogos. Agentes confirmam contatos de times da Itália e de Portugal.",
+        "fonte": "Diário do Ceará",
+        "imagem": "https://images.unsplash.com/photo-1518063319789-7217e6706b04?q=80&w=600&auto=format&fit=crop",
+        "url": "https://www.gazetaesportiva.com?id=curado-jogadores-1-2026-12-29",
+        "data": "2026-12-29T06:51:12.975Z",
+        "id": "curado-jogadores-1"
       },
       {
-        "titulo": "Reforço do Vila Nova marcou gol em Hugo Lloris na MLS; veja",
-        "desc": "Reforço do Vila Nova marcou gol em Hugo Lloris na MLS; veja\nO post Reforço do Vila Nova marcou gol em Hugo Lloris na MLS; veja apareceu primeiro em Gazeta Esportiva.",
-        "url": "https://www.gazetaesportiva.com/videos/st-louis-city-sc-los-angeles-football-club-2-0-gol-rafael-santos/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/0y018pre-1280.webp",
-        "data": "2026-12-28T21:21:56.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Novo reforço do Bahia, Wagner Leonardo manda recado à torcida: &#8220;Muito motivado&#8221;",
-        "desc": "Novo reforço do Bahia, Wagner Leonardo manda recado à torcida: \"Muito motivado\"\nO post Novo reforço do Bahia, Wagner Leonardo manda recado à torcida: &#8220;Muito motivado&#8221; a...",
-        "url": "https://www.gazetaesportiva.com/times/bahia/novo-reforco-do-bahia-wagner-leonardo-manda-recado-a-torcida-muito-motivado/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/HaoTKUtWMAAjRy-.webp",
-        "data": "2026-12-28T17:25:43.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Bahia anuncia Wagner Leonardo, ex-capitão do Vitória, como primeiro reforço da temporada",
-        "desc": "Bahia anuncia Wagner Leonardo, ex-capitão do Vitória, como primeiro reforço da temporada\nO post Bahia anuncia Wagner Leonardo, ex-capitão do Vitória, como primeiro reforço da tempo...",
-        "url": "https://www.gazetaesportiva.com/times/bahia/bahia-anuncia-wagner-leonardo-ex-vitoria-e-provoca-rival/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/HaoTKUtWMAAjRy-.webp",
-        "data": "2026-12-28T13:27:20.000Z",
-        "fonte": "Gazeta Esportiva"
+        "titulo": "Revelação do Ceará SC viaja para testes na Alemanha neste fim de semana",
+        "desc": "O jovem meio-campista de apenas 18 anos despertou interesse de clubes da Bundesliga após excelente atuação na Copa São Paulo.",
+        "fonte": "Vozão Diário",
+        "imagem": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=600&auto=format&fit=crop",
+        "url": "https://www.gazetaesportiva.com?id=curado-jogadores-2-2026-12-29",
+        "data": "2026-12-29T03:51:12.975Z",
+        "id": "curado-jogadores-2"
       }
     ]
   }

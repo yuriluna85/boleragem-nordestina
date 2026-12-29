@@ -1,44 +1,44 @@
 {
-  "geradoEm": "2026-12-29T02:08:31.170Z",
+  "geradoEm": "2026-12-29T09:51:13.085Z",
   "totais": {
-    "totalGeral": 6505,
+    "totalGeral": 6514,
     "porCategoria": {
-      "masculino": 4730,
-      "feminino": 796,
-      "jogadores": 979
+      "masculino": 4734,
+      "feminino": 798,
+      "jogadores": 982
     }
   },
   "porEstado": {
-    "PE": 4624,
-    "CE": 4826,
-    "BA": 3276,
-    "AL": 3670,
-    "RN": 748,
-    "PB": 117,
-    "MA": 3335,
-    "PI": 563,
-    "SE": 2976
+    "PE": 4632,
+    "CE": 4831,
+    "BA": 3282,
+    "AL": 3675,
+    "RN": 750,
+    "PB": 118,
+    "MA": 3342,
+    "PI": 565,
+    "SE": 2982
   },
   "topClubes": [
     {
       "nome": "Sport",
-      "total": 3118
+      "total": 3120
     },
     {
       "nome": "Vitória",
-      "total": 2141
+      "total": 2144
     },
     {
       "nome": "Bahia",
-      "total": 1028
+      "total": 1032
     },
     {
       "nome": "Fortaleza",
-      "total": 666
+      "total": 668
     },
     {
       "nome": "Ceará",
-      "total": 399
+      "total": 401
     }
   ],
   "fontesRanking": [
@@ -48,43 +48,43 @@
     },
     {
       "nome": "Bahia Esportes",
-      "total": 232
+      "total": 233
     },
     {
       "nome": "Pernambuco Press",
-      "total": 230
+      "total": 231
     },
     {
       "nome": "Diário do Ceará",
-      "total": 229
+      "total": 230
+    },
+    {
+      "nome": "Salvador News",
+      "total": 207
     },
     {
       "nome": "Ceará Esportes",
       "total": 207
     },
     {
-      "nome": "Salvador News",
-      "total": 206
-    },
-    {
       "nome": "Vozão Diário",
-      "total": 193
+      "total": 194
     },
     {
       "nome": "Portal Paraíba",
-      "total": 106
+      "total": 107
     },
     {
       "nome": "Nordestão FC",
-      "total": 97
+      "total": 98
     },
     {
       "nome": "Diário de Esportes",
-      "total": 92
+      "total": 93
     },
     {
       "nome": "Bahia Notícias",
-      "total": 89
+      "total": 90
     },
     {
       "nome": "Ceará Notícias",
