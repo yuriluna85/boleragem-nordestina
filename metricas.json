@@ -1,28 +1,28 @@
 {
-  "geradoEm": "2026-12-30T11:31:11.666Z",
+  "geradoEm": "2026-12-30T19:00:00.397Z",
   "totais": {
-    "totalGeral": 6537,
+    "totalGeral": 6542,
     "porCategoria": {
-      "masculino": 4749,
+      "masculino": 4754,
       "feminino": 801,
       "jogadores": 987
     }
   },
   "porEstado": {
-    "PE": 4648,
-    "CE": 4849,
+    "PE": 4651,
+    "CE": 4854,
     "BA": 3293,
-    "AL": 3688,
+    "AL": 3692,
     "RN": 754,
     "PB": 118,
-    "MA": 3350,
-    "PI": 568,
-    "SE": 2993
+    "MA": 3351,
+    "PI": 569,
+    "SE": 2997
   },
   "topClubes": [
     {
       "nome": "Sport",
-      "total": 3134
+      "total": 3138
     },
     {
       "nome": "Vitória",
@@ -38,13 +38,13 @@
     },
     {
       "nome": "Ceará",
-      "total": 402
+      "total": 403
     }
   ],
   "fontesRanking": [
     {
       "nome": "Gazeta Esportiva",
-      "total": 4675
+      "total": 4679
     },
     {
       "nome": "Bahia Esportes",
@@ -68,7 +68,7 @@
     },
     {
       "nome": "Vozão Diário",
-      "total": 194
+      "total": 195
     },
     {
       "nome": "Portal Paraíba",
