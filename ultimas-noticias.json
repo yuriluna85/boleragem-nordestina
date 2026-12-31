@@ -1,7 +1,15 @@
 {
-  "ultimaAtualizacao": "2026-12-30T19:00:00.303Z",
+  "ultimaAtualizacao": "2026-12-31T00:24:29.667Z",
   "dados": {
     "masculino": [
+      {
+        "titulo": "Técnico de Núbia detalha preparação e pressão para encerrar jejum na São Silvestre",
+        "desc": "Técnico e sogro de Núbia de Oliveira, Ferreirinha detalhou à Gazeta Esportiva a preparação da brasileira para a São Silvestre, revelou treinamentos sob temperaturas superiores a 32...",
+        "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/tecnico-nubia-preparacao-pressao-jejum-sao-silvestre/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/IMG_6604.webp",
+        "data": "2026-12-30T23:00:15.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
       {
         "titulo": "Palmeiras segue preparação para disputa da Copa São Paulo",
         "desc": "Palmeiras segue preparação para disputa da Copa São Paulo\nO post Palmeiras segue preparação para disputa da Copa São Paulo apareceu primeiro em Gazeta Esportiva.",
@@ -65,8 +73,8 @@
         "desc": "As Leoas venceram o clássico com autoridade por 4 a 1 e continuam invictas na competição nacional de futebol feminino.",
         "fonte": "Ceará Esportes",
         "imagem": "https://images.unsplash.com/photo-1543351611-58f69d7c1781?q=80&w=600&auto=format&fit=crop",
-        "url": "https://www.gazetaesportiva.com?id=curado-feminino-0-2026-12-30",
-        "data": "2026-12-30T19:00:00.297Z",
+        "url": "https://www.gazetaesportiva.com?id=curado-feminino-0-2026-12-31",
+        "data": "2026-12-31T00:24:29.659Z",
         "id": "curado-feminino-0"
       },
       {
@@ -75,7 +83,7 @@
         "fonte": "Pernambuco Press",
         "imagem": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-feminino-1-2026-12-30",
-        "data": "2026-12-30T16:00:00.297Z",
+        "data": "2026-12-30T21:24:29.659Z",
         "id": "curado-feminino-1"
       },
       {
@@ -84,7 +92,7 @@
         "fonte": "Salvador News",
         "imagem": "https://images.unsplash.com/photo-1551958219-acbc608c6d77?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-feminino-2-2026-12-30",
-        "data": "2026-12-30T13:00:00.297Z",
+        "data": "2026-12-30T18:24:29.659Z",
         "id": "curado-feminino-2"
       }
     ],
@@ -94,8 +102,8 @@
         "desc": "O veterano meia do Bahia comandou a vitória tricolor com passes decisivos e um belíssimo gol de fora da área, aplaudido de pé.",
         "fonte": "Bahia Esportes",
         "imagem": "https://images.unsplash.com/photo-1543351611-58f69d7c1781?q=80&w=600&auto=format&fit=crop",
-        "url": "https://www.gazetaesportiva.com?id=curado-jogadores-0-2026-12-30",
-        "data": "2026-12-30T19:00:00.297Z",
+        "url": "https://www.gazetaesportiva.com?id=curado-jogadores-0-2026-12-31",
+        "data": "2026-12-31T00:24:29.659Z",
         "id": "curado-jogadores-0"
       },
       {
@@ -104,7 +112,7 @@
         "fonte": "Diário do Ceará",
         "imagem": "https://images.unsplash.com/photo-1518063319789-7217e6706b04?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-jogadores-1-2026-12-30",
-        "data": "2026-12-30T16:00:00.297Z",
+        "data": "2026-12-30T21:24:29.659Z",
         "id": "curado-jogadores-1"
       },
       {
@@ -113,7 +121,7 @@
         "fonte": "Vozão Diário",
         "imagem": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-jogadores-2-2026-12-30",
-        "data": "2026-12-30T13:00:00.297Z",
+        "data": "2026-12-30T18:24:29.659Z",
         "id": "curado-jogadores-2"
       }
     ]
