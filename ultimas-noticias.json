@@ -1,69 +1,117 @@
 {
-  "ultimaAtualizacao": "2026-12-31T07:01:17.709Z",
+  "ultimaAtualizacao": "2026-12-31T15:35:24.932Z",
   "dados": {
     "masculino": [
+      {
+        "titulo": "Courtois sofre entorse no tornozelo durante treino do Real Madrid",
+        "desc": "Courtois sofre entorse no tornozelo durante treino do Real Madrid\nO post Courtois sofre entorse no tornozelo durante treino do Real Madrid apareceu primeiro em Gazeta Esportiva.",
+        "url": "https://www.gazetaesportiva.com/times/real-madrid/courtois-sofre-lesao-tornozelo-real-madrid/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/WhatsApp-Image-2024-03-20-at-09.25.44.jpeg",
+        "data": "2026-12-31T14:32:20.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
+      {
+        "titulo": "São Paulo empresta lateral Maílton ao Vila Nova; veja detalhes",
+        "desc": "São Paulo empresta lateral Maílton ao Vila Nova; veja detalhes\nO post São Paulo empresta lateral Maílton ao Vila Nova; veja detalhes apareceu primeiro em Gazeta Esportiva.",
+        "url": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-emprestimo-lateral-mailton-vila-nova/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/Ha3ovdRXMAAqZZ9.webp",
+        "data": "2026-12-31T14:16:13.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
+      {
+        "titulo": "Samwel Nyamai celebra título da São Silvestre e revela estratégia para vitória",
+        "desc": "Campeão da 101ª edição da São Silvestre, o queniano Samwel Nyamai revelou que decidiu acelerar a partir do sétimo quilômetro, apesar do calor e da umidade. O atleta venceu a prova ...",
+        "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/samwel-nyamai-estrategia-vitoria-sao-silvestre/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261231__E3PY6JB__v1__HighRes__AthleticsBraSaintSilvestreRace.webp",
+        "data": "2026-12-31T12:37:17.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
+      {
+        "titulo": "Vice da São Silvestre, uruguaio Valentín Soca promete voltar em 2027: “Vou ganhar”",
+        "desc": "Único sul-americano no pódio masculino da São Silvestre de 2026, o uruguaio Valentín Soca celebrou o vice-campeonato em entrevistas exclusivas à Gazeta Esportiva, detalhou sua arra...",
+        "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/valentin-soca-vice-sao-silvestre-promessa-titulo-2027/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261231__E3PY6JM__v1__HighRes__AthleticsBraSaintSilvestreRace.webp",
+        "data": "2026-12-31T11:31:14.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
+      {
+        "titulo": "Corredores curtem a 101ª edição da São Silvestre; veja galeria de fotos",
+        "desc": "O post Corredores curtem a 101ª edição da São Silvestre; veja galeria de fotos apareceu primeiro em Gazeta Esportiva.",
+        "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/corredores-curtem-a-101a-edicao-da-sao-silvestre-veja-galeria-de-fotos/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261231__E3PV4A4__v1__MidRes__AthleticsBraSaintSilvestreRace.webp",
+        "data": "2026-12-31T10:39:30.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
+      {
+        "titulo": "Veja galeria de fotos da 101ª edição da Corrida de São Silvestre",
+        "desc": "O post Veja galeria de fotos da 101ª edição da Corrida de São Silvestre apareceu primeiro em Gazeta Esportiva.",
+        "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/veja-galeria-de-fotos-da-101a-edicao-da-corrida-de-sao-silvestre/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261231__E3PV49Y__v1__MidRes__AthleticsBraSaintSilvestreRace.webp",
+        "data": "2026-12-31T10:33:06.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
+      {
+        "titulo": "Coalizão árabe-israelense pede à Fifa punição para cânticos racistas",
+        "desc": "Coalizão árabe-israelense pede à Fifa punição para cânticos racistas\nO post Coalizão árabe-israelense pede à Fifa punição para cânticos racistas apareceu primeiro em Gazeta Esporti...",
+        "url": "https://www.gazetaesportiva.com/todas-as-noticias/fifa-investigacao-canticos-racistas-beitar-jerusalem/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261227__E3FV3KH__v1__MidRes__IsraelPolitics.webp",
+        "data": "2026-12-31T09:43:05.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
+      {
+        "titulo": "Manchester United bate Sunderland e emenda segunda vitória seguida",
+        "desc": "Manchester United bate Sunderland e emenda segunda vitória seguida\nO post Manchester United bate Sunderland e emenda segunda vitória seguida apareceu primeiro em Gazeta Esportiva.",
+        "url": "https://www.gazetaesportiva.com/times/manchester-united/manchester-united-vence-sunderland-premier-league/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261230__E3NZ4R8__v1__MidRes__FblEngPrManUtdSunderland.webp",
+        "data": "2026-12-31T09:38:50.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
+      {
+        "titulo": "Arsenal vence Fulham e abre vantagem na liderança do Inglês",
+        "desc": "Arsenal vence Fulham e abre vantagem na liderança do Inglês\nO post Arsenal vence Fulham e abre vantagem na liderança do Inglês apareceu primeiro em Gazeta Esportiva.",
+        "url": "https://www.gazetaesportiva.com/times/arsenal/arsenal-vence-fulham-amplia-vantagem-lideranca-ingles/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261230__E3P66DM__v1__MidRes__FblEngPrFulhamArsenal.webp",
+        "data": "2026-12-31T09:31:33.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
+      {
+        "titulo": "Lando Norris recebe distinção do rei Charles III",
+        "desc": "Lando Norris recebe distinção do rei Charles III\nO post Lando Norris recebe distinção do rei Charles III apareceu primeiro em Gazeta Esportiva.",
+        "url": "https://www.gazetaesportiva.com/motor/formula-1/lando-norris-homenageado-rei-charles-iii/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2025/11/AFP__20251109__83JK4FG__v2__HighRes__TopshotAutoPrixF1BraPodium.webp",
+        "data": "2026-12-31T09:19:17.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
+      {
+        "titulo": "Omar Daf é nomeado técnico do Congo",
+        "desc": "Omar Daf é nomeado técnico do Congo\nO post Omar Daf é nomeado técnico do Congo apareceu primeiro em Gazeta Esportiva.",
+        "url": "https://www.gazetaesportiva.com/todas-as-noticias/omar-daf-novo-tecnico-republica-do-congo/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/1618505-omar-daf-assume-comando-da-selecao-do-congo.webp",
+        "data": "2026-12-31T09:08:04.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
+      {
+        "titulo": "Corinthians anuncia venda de Duda Sampaio por valor recorde",
+        "desc": "Corinthians anuncia venda de Duda Sampaio por valor recorde\nO post Corinthians anuncia venda de Duda Sampaio por valor recorde apareceu primeiro em Gazeta Esportiva.",
+        "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-vende-duda-sampaio-kansas-city-current/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261230__E3NV8T3__v1__MidRes__FilesFblBraUsaWomenCorinthiansKansasCity.webp",
+        "data": "2026-12-31T08:59:50.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
+      {
+        "titulo": "Messi, Antonelli, Zverev, Sawe&#8230; os esportistas que marcaram o ano de 2026",
+        "desc": "Messi, Antonelli, Zverev, Sawe... os esportistas que marcaram o ano de 2026\nO post Messi, Antonelli, Zverev, Sawe&#8230; os esportistas que marcaram o ano de 2026 apareceu primeiro...",
+        "url": "https://www.gazetaesportiva.com/mais-esportes/destaques-esporte-mundial-2026/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/06/AFP__20260617__B7CB6YG__v1__HighRes__FblWc2026Match19ArgAlg.webp",
+        "data": "2026-12-31T08:00:34.000Z",
+        "fonte": "Gazeta Esportiva"
+      },
       {
         "titulo": "Técnico de Núbia detalha preparação e pressão para encerrar jejum na São Silvestre",
         "desc": "Técnico e sogro de Núbia de Oliveira, Ferreirinha detalhou à Gazeta Esportiva a preparação da brasileira para a São Silvestre, revelou treinamentos sob temperaturas superiores a 32...",
         "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/tecnico-nubia-preparacao-pressao-jejum-sao-silvestre/",
         "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/IMG_6604.webp",
         "data": "2026-12-30T23:00:15.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Palmeiras segue preparação para disputa da Copa São Paulo",
-        "desc": "Palmeiras segue preparação para disputa da Copa São Paulo\nO post Palmeiras segue preparação para disputa da Copa São Paulo apareceu primeiro em Gazeta Esportiva.",
-        "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-segue-preparacao-para-disputa-da-copa-sao-paulo/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/reparaca.webp",
-        "data": "2026-12-30T16:38:52.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Vasco treina forte em dois períodos na pré-temporada",
-        "desc": "Vasco treina forte em dois períodos na pré-temporada\nO post Vasco treina forte em dois períodos na pré-temporada apareceu primeiro em Gazeta Esportiva.",
-        "url": "https://www.gazetaesportiva.com/times/vasco/vasco-treina-forte-em-dois-periodos-na-pre-temporada/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/tre.webp",
-        "data": "2026-12-30T15:55:27.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Conselho do São Paulo aprova orçamento para 2027; veja detalhes",
-        "desc": "Conselho do São Paulo aprova orçamento para 2027; veja detalhes\nO post Conselho do São Paulo aprova orçamento para 2027; veja detalhes apareceu primeiro em Gazeta Esportiva.",
-        "url": "https://www.gazetaesportiva.com/times/sao-paulo/conselho-sao-paulo-aprova-orcamento-2027/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/11/855574697-55364391151a59524a3f1k-e1782915786455.webp",
-        "data": "2026-12-30T12:07:58.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Relembre quando o mundo se despediu do Rei Pelé",
-        "desc": "Relembre quando o mundo se despediu do Rei Pelé\nO post Relembre quando o mundo se despediu do Rei Pelé apareceu primeiro em Gazeta Esportiva.",
-        "url": "https://www.gazetaesportiva.com/times/santos/relembre-quando-o-mundo-se-despediu-do-rei-pele/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/und.webp",
-        "data": "2026-12-30T12:02:50.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Despedida do Rei Pelé; relembre grandes momentos",
-        "desc": "Despedida do Rei Pelé; relembre grandes momentos\nO post Despedida do Rei Pelé; relembre grandes momentos apareceu primeiro em Gazeta Esportiva.",
-        "url": "https://www.gazetaesportiva.com/times/santos/despedida-do-rei-pele-relembre-grandes-momentos/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/Ple.webp",
-        "data": "2026-12-30T11:20:34.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Raio-X do Santos em 2026: aproveitamento, artilheiros e números da temporada",
-        "desc": "O Santos encerrou 2026 com 25 vitórias, 22 empates e 18 derrotas em 65 jogos oficiais. Gabigol foi o artilheiro do Peixe, com 26 dos 96 gols da equipe. No Brasileirão, o clube term...",
-        "url": "https://www.gazetaesportiva.com/times/santos/santos-2026-numeros-aproveitamento-artilheiros/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/55687329738_a4e9e22927_3k.webp",
-        "data": "2026-12-30T10:00:09.000Z",
-        "fonte": "Gazeta Esportiva"
-      },
-      {
-        "titulo": "Sesi Franca domina Pinheiros e conquista 12ª vitória consecutiva no NBB",
-        "desc": "O Sesi Franca venceu o Pinheiros por 78 a 57 nesta terça-feira, em São Paulo, pelo Novo Basquete Brasil (NBB) 2026/27. Na reedição da final da temporada passada, a equipe de Franca...",
-        "url": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/sesi-franca-vence-pinheiros-e-chega-a-12-vitorias-consecutivas-no-nbb/",
-        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/55719237904_a69d2b3ac0_4k.webp",
-        "data": "2026-12-30T01:19:47.000Z",
         "fonte": "Gazeta Esportiva"
       }
     ],
@@ -74,7 +122,7 @@
         "fonte": "Ceará Esportes",
         "imagem": "https://images.unsplash.com/photo-1543351611-58f69d7c1781?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-feminino-0-2026-12-31",
-        "data": "2026-12-31T07:01:17.701Z",
+        "data": "2026-12-31T15:35:24.925Z",
         "id": "curado-feminino-0"
       },
       {
@@ -83,7 +131,7 @@
         "fonte": "Pernambuco Press",
         "imagem": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-feminino-1-2026-12-31",
-        "data": "2026-12-31T04:01:17.701Z",
+        "data": "2026-12-31T12:35:24.925Z",
         "id": "curado-feminino-1"
       },
       {
@@ -92,7 +140,7 @@
         "fonte": "Salvador News",
         "imagem": "https://images.unsplash.com/photo-1551958219-acbc608c6d77?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-feminino-2-2026-12-31",
-        "data": "2026-12-31T01:01:17.701Z",
+        "data": "2026-12-31T09:35:24.925Z",
         "id": "curado-feminino-2"
       }
     ],
@@ -103,8 +151,16 @@
         "fonte": "Bahia Esportes",
         "imagem": "https://images.unsplash.com/photo-1543351611-58f69d7c1781?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-jogadores-0-2026-12-31",
-        "data": "2026-12-31T07:01:17.701Z",
+        "data": "2026-12-31T15:35:24.925Z",
         "id": "curado-jogadores-0"
+      },
+      {
+        "titulo": "Grêmio anuncia contratação de jovem destaque do Ceará",
+        "desc": "O Grêmio anunciou a contratação do meia-atacante Melk, de 20 anos, destaque do Ceará em 2026. O jogador assinou contrato por quatro temporadas com o Tricolor gaúcho. Em seu primeir...",
+        "url": "https://www.gazetaesportiva.com/times/gremio/gremio-anuncia-contratacao-melk-destaque-ceara/",
+        "imagem": "https://static.gazetaesportiva.com/uploads/2026/12/068bJ000011t6aGQAQ_BANNER-MELK.webp",
+        "data": "2026-12-31T13:41:55.000Z",
+        "fonte": "Gazeta Esportiva"
       },
       {
         "titulo": "Renato Kayzer entra na mira de clubes europeus após grande fase no Castelão",
@@ -112,7 +168,7 @@
         "fonte": "Diário do Ceará",
         "imagem": "https://images.unsplash.com/photo-1518063319789-7217e6706b04?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-jogadores-1-2026-12-31",
-        "data": "2026-12-31T04:01:17.701Z",
+        "data": "2026-12-31T12:35:24.925Z",
         "id": "curado-jogadores-1"
       },
       {
@@ -121,7 +177,7 @@
         "fonte": "Vozão Diário",
         "imagem": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=600&auto=format&fit=crop",
         "url": "https://www.gazetaesportiva.com?id=curado-jogadores-2-2026-12-31",
-        "data": "2026-12-31T01:01:17.701Z",
+        "data": "2026-12-31T09:35:24.925Z",
         "id": "curado-jogadores-2"
       }
     ]
