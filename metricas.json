@@ -1,28 +1,28 @@
 {
-  "geradoEm": "2027-01-01T10:00:05.223Z",
+  "geradoEm": "2027-01-01T18:04:53.942Z",
   "totais": {
-    "totalGeral": 6571,
+    "totalGeral": 6574,
     "porCategoria": {
-      "masculino": 4772,
+      "masculino": 4774,
       "feminino": 807,
-      "jogadores": 992
+      "jogadores": 993
     }
   },
   "porEstado": {
     "PE": 4669,
-    "CE": 4878,
-    "BA": 3303,
-    "AL": 3709,
+    "CE": 4879,
+    "BA": 3304,
+    "AL": 3712,
     "RN": 758,
     "PB": 118,
-    "MA": 3370,
+    "MA": 3372,
     "PI": 571,
-    "SE": 3011
+    "SE": 3012
   },
   "topClubes": [
     {
       "nome": "Sport",
-      "total": 3154
+      "total": 3156
     },
     {
       "nome": "Vitória",
@@ -30,7 +30,7 @@
     },
     {
       "nome": "Bahia",
-      "total": 1042
+      "total": 1043
     },
     {
       "nome": "Fortaleza",
@@ -44,7 +44,7 @@
   "fontesRanking": [
     {
       "nome": "Gazeta Esportiva",
-      "total": 4696
+      "total": 4699
     },
     {
       "nome": "Bahia Esportes",
